@@ -1,0 +1,22 @@
+# Environment and secrets
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Database
+*.db
+*.sqlite3
+*.db-journal
+
+# Uploads and local data
+temp_uploads/
+*.csv
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
